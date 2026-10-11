@@ -55,15 +55,37 @@
     border-top: 1px solid rgba(28, 36, 32, 0.15);
     font-size: 0.95rem;
   }
-  .lang-divider {
+  .lang-block + .lang-block {
     margin: 64px 0 32px;
     border-top: 2px dashed rgba(28, 36, 32, 0.2);
     padding-top: 32px;
+  }
+  .lang-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    margin-bottom: 28px;
+    font-size: 0.9rem;
+  }
+  .lang-nav a {
+    color: var(--ink-soft);
+    text-decoration: none;
+  }
+  .lang-nav a.current {
+    color: var(--accent);
+    font-weight: 600;
   }
 </style>
 </head>
 <body>
 <main>
+  <nav class="lang-nav">
+    <a href="?lang=en" data-lang="en" lang="en">English</a>
+    <a href="?lang=ko" data-lang="ko" lang="ko">한국어</a>
+    <a href="?lang=ja" data-lang="ja" lang="ja">日本語</a>
+    <a href="?lang=zh-Hans" data-lang="zh-Hans" lang="zh-Hans">简体中文</a>
+  </nav>
+  <div class="lang-block" data-lang="en" lang="en">
   <h1>TimelineVault — Privacy Policy</h1>
   <p class="updated">Last updated: September 4, 2026</p>
 
@@ -107,8 +129,9 @@
   <div class="contact">
     <strong>Contact:</strong> wowpanel.seo@gmail.com
   </div>
+  </div>
 
-  <div class="lang-divider">
+  <div class="lang-block" data-lang="ko" lang="ko">
     <h1>타임라인 금고 — 개인정보처리방침</h1>
     <p class="updated">최종 수정일: 2026년 9월 4일</p>
 
@@ -154,7 +177,7 @@
     </div>
   </div>
 
-  <div class="lang-divider">
+  <div class="lang-block" data-lang="ja" lang="ja">
     <h1>TimelineVault — プライバシーポリシー</h1>
     <p class="updated">最終更新日：2026年9月4日</p>
 
@@ -200,7 +223,7 @@
     </div>
   </div>
 
-  <div class="lang-divider">
+  <div class="lang-block" data-lang="zh-Hans" lang="zh-Hans">
     <h1>TimelineVault — 隐私政策</h1>
     <p class="updated">最终更新日期：2026年9月4日</p>
 
@@ -246,5 +269,45 @@
     </div>
   </div>
 </main>
+<script>
+  // 읽는 사람의 언어에 맞는 단락을 맨 위로 올린다. 앱은 ?lang=ko 처럼 자기 언어를 붙여서
+  // 열고, 그 값이 없으면 브라우저 언어를 본다. 스크립트가 꺼져 있으면 원래 순서(영어부터)
+  // 그대로 보인다.
+  (function () {
+    var main = document.querySelector('main');
+    var nav = document.querySelector('.lang-nav');
+    function pick(tag) {
+      tag = (tag || '').toLowerCase();
+      if (tag.indexOf('ko') === 0) return 'ko';
+      if (tag.indexOf('ja') === 0) return 'ja';
+      if (tag.indexOf('zh') === 0) {
+        return /hant|-tw|-hk|-mo/.test(tag) ? 'en' : 'zh-Hans';
+      }
+      if (tag.indexOf('en') === 0) return 'en';
+      return null;
+    }
+    function show(lang) {
+      var block = main.querySelector('.lang-block[data-lang="' + lang + '"]');
+      if (!block) return;
+      nav.after(block);
+      document.documentElement.lang = lang;
+      document.title = block.querySelector('h1').textContent;
+      nav.querySelectorAll('a').forEach(function (a) {
+        a.classList.toggle('current', a.getAttribute('data-lang') === lang);
+      });
+      window.scrollTo(0, 0);
+    }
+    var lang = pick(new URLSearchParams(location.search).get('lang'));
+    var preferred = navigator.languages || [navigator.language];
+    for (var i = 0; !lang && i < preferred.length; i++) lang = pick(preferred[i]);
+    show(lang || 'en');
+    nav.addEventListener('click', function (event) {
+      var target = event.target.closest('a[data-lang]');
+      if (!target) return;
+      event.preventDefault();
+      show(target.getAttribute('data-lang'));
+    });
+  })();
+</script>
 </body>
 </html>
