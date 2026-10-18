@@ -84,6 +84,8 @@
     <a href="?lang=ko" data-lang="ko" lang="ko">한국어</a>
     <a href="?lang=ja" data-lang="ja" lang="ja">日本語</a>
     <a href="?lang=zh-Hans" data-lang="zh-Hans" lang="zh-Hans">简体中文</a>
+    <a href="?lang=zh-Hant" data-lang="zh-Hant" lang="zh-Hant">繁體中文</a>
+    <a href="?lang=fr" data-lang="fr" lang="fr">Français</a>
   </nav>
   <div class="lang-block" data-lang="en" lang="en">
   <h1>TimelineVault — Privacy Policy</h1>
@@ -94,21 +96,24 @@
   </div>
 
   <h2>1. Data We Collect</h2>
-  <p>TimelineVault does not collect any personal data. There is no account or sign-in, no analytics, no advertising SDKs, and no tracking. The app has no networking code and works fully offline.</p>
+  <p>TimelineVault does not collect any personal data. There is no account or sign-in, no analytics, no advertising SDKs, and no tracking. The app works fully offline. Its only network requests are a once-a-day check of the public App Store for a newer version (only the app's ID is sent) and, through Apple's App Store, the check of whether Pro has been purchased; none of your data is ever sent.</p>
 
   <h2>2. How Data Is Stored</h2>
   <ul>
     <li><strong>Notes and photo records:</strong> stored only in local device storage.</li>
     <li><strong>Vault entries</strong> (passwords, ID numbers, card details, etc.): stored in Apple's Keychain, protected by Face ID or your device passcode.</li>
     <li><strong>Photos attached to vault entries:</strong> encrypted on-device (AES-GCM); the encryption key never leaves your device.</li>
+    <li><strong>Text in photos:</strong> so that you can search for it, text in the photos of your notes and photo records is recognized entirely on-device by iOS and stored only on your device. Photos attached to vault entries are never read.</li>
+    <li><strong>Widget:</strong> the titles and dates of your countdowns, and the name and expiry date of vault entries for which you turn on “Show in Widget”, are kept on-device where the widget can read them and are shown without authentication.</li>
+    <li><strong>Emergency Printout:</strong> created in memory only after you authenticate and handed straight to the iOS print screen; the app does not save it as a file.</li>
   </ul>
 
   <h2>3. Why We Request Permissions</h2>
   <ul>
-    <li><strong>Camera:</strong> only to let you take a photo to attach to a record.</li>
+    <li><strong>Camera:</strong> only to let you take a photo or scan a document to attach to a record.</li>
     <li><strong>Photo Library:</strong> only to let you attach an existing photo, or save a photo from the app back to your library.</li>
     <li><strong>Face ID:</strong> only to unlock protected records or the app itself; biometric data is processed entirely on-device by iOS and never reaches the app or the developer.</li>
-    <li><strong>Notifications:</strong> only to remind you locally when an ID, card, or membership is about to expire; notification content never leaves your device.</li>
+    <li><strong>Notifications:</strong> only to remind you locally of a countdown you set, or when an ID, card, or membership is about to expire; notification content never leaves your device.</li>
   </ul>
 
   <h2>4. Backup Files</h2>
@@ -116,9 +121,10 @@
 
   <h2>5. Third-Party Sharing</h2>
   <p>Since no data is collected, none is shared with or sold to third parties.</p>
+  <p><strong>Pro purchase:</strong> the optional one-time Pro purchase is processed by Apple through the App Store. The app only learns from Apple whether Pro is unlocked on your Apple Account; it never receives your payment details, and the developer receives no information that identifies you.</p>
 
   <h2>6. Data Deletion</h2>
-  <p>Deleted records pass through Trash and are permanently removed after a set period. Deleting the app removes all data, including Keychain-stored vault entries, from your device.</p>
+  <p>Deleted records pass through Trash and are permanently removed after a set period. Deleting the app removes your records and photos from your device. iOS does not erase Keychain items when an app is deleted, so Keychain items such as the protected values of vault entries and the field names of your forms can remain on the device; other apps cannot read them, and they are erased the first time the app is opened after being installed again. The key that opens your backup files is kept, so that you can restore a backup after reinstalling.</p>
 
   <h2>7. Children's Privacy</h2>
   <p>This app is rated 4+ and does not knowingly collect personal information from children under 13.</p>
@@ -140,21 +146,24 @@
     </div>
 
     <h2>1. 수집하는 개인정보</h2>
-    <p>타임라인 금고는 어떠한 개인정보도 수집하지 않습니다. 회원가입·로그인 기능이 없고, 분석(analytics) 도구나 광고 SDK, 사용자 추적(tracking) 기능을 포함하지 않습니다. 앱은 인터넷 연결 없이도 동작하며, 서버와 통신하는 코드가 존재하지 않습니다.</p>
+    <p>타임라인 금고는 어떠한 개인정보도 수집하지 않습니다. 회원가입·로그인 기능이 없고, 분석(analytics) 도구나 광고 SDK, 사용자 추적(tracking) 기능을 포함하지 않습니다. 앱은 인터넷 연결 없이도 동작합니다. 앱이 하는 통신은 두 가지뿐입니다. 새 버전이 나왔는지 하루 한 번 공개 App Store에 확인하는 것(앱의 ID만 보냅니다)과, Apple의 App Store를 통해 Pro를 구매했는지 확인하는 것입니다. 사용자의 데이터는 보내지 않습니다.</p>
 
     <h2>2. 데이터 저장 방식</h2>
     <ul>
       <li><strong>메모·사진기록:</strong> 사용자의 iPhone 내부 저장공간에만 저장됩니다.</li>
       <li><strong>중요정보(비밀번호, 신분증 번호, 카드 정보 등):</strong> Apple의 Keychain에 저장되며, Face ID 또는 기기 암호로 보호됩니다.</li>
       <li><strong>중요정보에 첨부한 사진:</strong> 기기 내부에 암호화(AES-GCM)되어 저장되며, 암호화 키는 해당 기기를 벗어나지 않습니다.</li>
+      <li><strong>사진 속 글자:</strong> 검색할 수 있도록 메모·사진기록의 사진에 찍힌 글자를 iOS가 기기 안에서만 인식하며, 인식한 글자는 기기에만 저장됩니다. 중요정보에 첨부한 사진은 읽지 않습니다.</li>
+      <li><strong>위젯:</strong> D-Day의 제목과 날짜, 그리고 사용자가 "위젯에 표시"를 켠 중요정보의 이름과 만료일은 위젯이 읽을 수 있도록 기기 안에 보관되며 인증 없이 표시됩니다.</li>
+      <li><strong>비상용 인쇄본:</strong> 인증을 마친 뒤 메모리에서만 만들어 iOS 인쇄 화면으로 바로 넘기며, 앱은 이를 파일로 저장하지 않습니다.</li>
     </ul>
 
     <h2>3. 기기 권한 사용 목적</h2>
     <ul>
-      <li><strong>카메라:</strong> 기록에 첨부할 사진을 직접 촬영하는 용도로만 사용됩니다.</li>
+      <li><strong>카메라:</strong> 기록에 첨부할 사진을 직접 촬영하거나 서류를 스캔하는 용도로만 사용됩니다.</li>
       <li><strong>사진 라이브러리:</strong> 사용자가 선택한 사진을 기록에 첨부하거나, 앱에서 사진을 사진 앱에 저장하는 용도로만 사용됩니다.</li>
       <li><strong>Face ID:</strong> 잠긴 기록을 열거나 앱 진입을 잠그는 용도로만 사용되며, 생체정보 자체는 앱이나 개발자에게 전달되지 않고 iOS가 기기 안에서만 처리합니다.</li>
-      <li><strong>알림:</strong> 신분증·카드·멤버십 등의 만료일이 임박했을 때 기기 내에서 알림을 보내는 용도로만 사용됩니다. 알림 내용은 기기 밖으로 전송되지 않습니다.</li>
+      <li><strong>알림:</strong> 사용자가 정한 D-Day나 신분증·카드·멤버십 등의 만료일이 다가왔을 때 기기 내에서 알림을 보내는 용도로만 사용됩니다. 알림 내용은 기기 밖으로 전송되지 않습니다.</li>
     </ul>
 
     <h2>4. 백업 파일</h2>
@@ -162,9 +171,10 @@
 
     <h2>5. 제3자 제공</h2>
     <p>수집하는 데이터가 없으므로, 어떠한 개인정보도 제3자에게 제공되거나 판매되지 않습니다.</p>
+    <p><strong>Pro 구매:</strong> 한 번 구매하는 Pro(선택 사항)의 결제는 Apple이 App Store를 통해 처리합니다. 앱은 사용자의 Apple 계정에서 Pro가 열려 있는지만 Apple에게서 확인하며, 결제 정보를 받지 않습니다. 개발자는 사용자를 식별할 수 있는 정보를 받지 않습니다.</p>
 
     <h2>6. 데이터 삭제</h2>
-    <p>기록을 삭제하면 휴지통을 거쳐 일정 기간 후 기기에서 완전히 삭제됩니다. 앱을 삭제하면 Keychain에 저장된 중요정보를 포함한 모든 데이터가 기기에서 함께 삭제됩니다.</p>
+    <p>기록을 삭제하면 휴지통을 거쳐 일정 기간 후 기기에서 완전히 삭제됩니다. 앱을 삭제하면 기록과 사진이 기기에서 함께 삭제됩니다. iOS는 앱을 삭제해도 Keychain 항목을 지우지 않으므로 중요정보의 보호된 값과 내 양식의 칸 이름 같은 Keychain 항목은 기기에 남을 수 있습니다. 다른 앱은 이 값을 읽을 수 없으며, 앱을 다시 설치해 처음 열 때 삭제됩니다. 백업 파일을 여는 열쇠는 다시 설치한 뒤 백업을 복원할 수 있도록 남겨 둡니다.</p>
 
     <h2>7. 아동의 개인정보</h2>
     <p>본 앱은 만 4세 이상 이용 가능하도록 설계되었으며, 만 13세 미만 아동으로부터 개인정보를 의도적으로 수집하지 않습니다.</p>
@@ -186,21 +196,24 @@
     </div>
 
     <h2>1. 収集する個人情報</h2>
-    <p>TimelineVault はいかなる個人情報も収集しません。会員登録・ログイン機能はなく、アナリティクスツールや広告SDK、トラッキング機能も含まれていません。アプリはインターネット接続がなくても動作し、サーバーと通信するコードは存在しません。</p>
+    <p>TimelineVault はいかなる個人情報も収集しません。会員登録・ログイン機能はなく、アナリティクスツールや広告SDK、トラッキング機能も含まれていません。アプリはインターネット接続がなくても動作します。アプリが行う通信は2つだけです。新しいバージョンがあるかを1日1回、公開のApp Storeに確認すること(送信されるのはアプリのIDのみ)と、AppleのApp Storeを通じてProの購入状況を確認することです。ユーザーのデータは送信されません。</p>
 
     <h2>2. データの保存方法</h2>
     <ul>
       <li><strong>メモ・写真記録：</strong> ユーザーのiPhone内部ストレージにのみ保存されます。</li>
       <li><strong>重要情報（パスワード、身分証番号、カード情報など）：</strong> AppleのKeychainに保存され、Face IDまたは端末パスコードで保護されます。</li>
       <li><strong>重要情報に添付した写真：</strong> 端末内部で暗号化（AES-GCM）されて保存され、暗号化キーは該当端末の外に出ません。</li>
+      <li><strong>写真内の文字：</strong> 検索できるように、メモ・写真記録の写真に写った文字をiOSが端末内でのみ認識し、認識した文字は端末にのみ保存されます。重要情報に添付した写真は読み取りません。</li>
+      <li><strong>ウィジェット：</strong> カウントダウンのタイトルと日付、およびユーザーが「ウィジェットに表示」をオンにした重要情報の名前と有効期限は、ウィジェットが読み取れるよう端末内に保管され、認証なしで表示されます。</li>
+      <li><strong>緊急用プリント：</strong> 認証の完了後にメモリ上でのみ作成してiOSのプリント画面にそのまま渡し、アプリがファイルとして保存することはありません。</li>
     </ul>
 
     <h2>3. 端末権限の使用目的</h2>
     <ul>
-      <li><strong>カメラ：</strong> 記録に添付する写真を撮影する用途にのみ使用されます。</li>
+      <li><strong>カメラ：</strong> 記録に添付する写真を撮影したり、書類をスキャンしたりする用途にのみ使用されます。</li>
       <li><strong>写真ライブラリ：</strong> ユーザーが選択した写真を記録に添付したり、アプリから写真アプリへ保存したりする用途にのみ使用されます。</li>
       <li><strong>Face ID：</strong> ロックされた記録を開いたり、アプリの起動をロックしたりする用途にのみ使用され、生体情報自体はアプリや開発者に渡されず、iOSが端末内でのみ処理します。</li>
-      <li><strong>通知：</strong> 身分証・カード・会員権などの有効期限が近づいたときに端末内で通知を送る用途にのみ使用されます。通知の内容が端末の外に送信されることはありません。</li>
+      <li><strong>通知：</strong> ユーザーが設定したカウントダウンや、身分証・カード・会員権などの有効期限が近づいたときに端末内で通知を送る用途にのみ使用されます。通知の内容が端末の外に送信されることはありません。</li>
     </ul>
 
     <h2>4. バックアップファイル</h2>
@@ -208,9 +221,10 @@
 
     <h2>5. 第三者提供</h2>
     <p>収集するデータがないため、いかなる個人情報も第三者に提供・販売されることはありません。</p>
+    <p><strong>Proの購入：</strong> 買い切りのPro(任意)の決済は、AppleがApp Storeを通じて処理します。アプリは、お使いのApple AccountでProが有効かどうかだけをAppleから確認し、決済情報を受け取ることはありません。開発者がユーザーを特定できる情報を受け取ることもありません。</p>
 
     <h2>6. データの削除</h2>
-    <p>記録を削除すると、ゴミ箱を経て一定期間後に端末から完全に削除されます。アプリを削除すると、Keychainに保存された重要情報を含むすべてのデータが端末から一緒に削除されます。</p>
+    <p>記録を削除すると、ゴミ箱を経て一定期間後に端末から完全に削除されます。アプリを削除すると、記録と写真は端末から一緒に削除されます。iOSはアプリを削除してもKeychainの項目を消去しないため、重要情報の保護された値やマイフォームの項目名などのKeychain項目は端末に残ることがあります。ほかのアプリがこの値を読み取ることはできず、アプリを再インストールして最初に開いたときに削除されます。バックアップファイルを開くための鍵は、再インストール後にバックアップを復元できるよう残します。</p>
 
     <h2>7. 児童の個人情報</h2>
     <p>本アプリは4歳以上を対象として設計されており、13歳未満の児童から個人情報を意図的に収集することはありません。</p>
@@ -232,21 +246,24 @@
     </div>
 
     <h2>1. 收集的个人信息</h2>
-    <p>TimelineVault 不收集任何个人信息。应用没有注册或登录功能，不包含任何分析工具、广告SDK或用户追踪功能。该应用无需联网即可使用，不存在与服务器通信的代码。</p>
+    <p>TimelineVault 不收集任何个人信息。应用没有注册或登录功能，不包含任何分析工具、广告SDK或用户追踪功能。该应用无需联网即可使用。应用的网络请求只有两种：每天一次向公开的 App Store 查询是否有新版本（仅发送应用的 ID），以及通过 Apple 的 App Store 确认是否已购买 Pro。不会发送用户的任何数据。</p>
 
     <h2>2. 数据存储方式</h2>
     <ul>
       <li><strong>备忘录/照片记录：</strong> 仅保存在用户iPhone的内部存储空间中。</li>
       <li><strong>重要信息（密码、证件号码、卡片信息等）：</strong> 保存在Apple的钥匙串（Keychain）中，通过Face ID或设备密码进行保护。</li>
       <li><strong>重要信息中附加的照片：</strong> 在设备内部进行加密（AES-GCM）后保存，加密密钥不会离开该设备。</li>
+      <li><strong>照片中的文字：</strong> 为便于搜索，备忘录和照片记录所附照片中的文字由iOS仅在设备内识别，识别出的文字仅保存在设备中。重要信息中附加的照片不会被读取。</li>
+      <li><strong>小组件：</strong> 倒数日的标题和日期，以及用户开启“在小组件中显示”的重要信息的名称和有效期，会保存在设备内供小组件读取，并且无需验证即可显示。</li>
+      <li><strong>应急打印件：</strong> 仅在验证完成后于内存中生成，并直接交给iOS的打印界面，应用不会将其保存为文件。</li>
     </ul>
 
     <h2>3. 设备权限使用目的</h2>
     <ul>
-      <li><strong>相机：</strong> 仅用于拍摄要附加到记录中的照片。</li>
+      <li><strong>相机：</strong> 仅用于拍摄照片或扫描文件，以附加到记录中。</li>
       <li><strong>照片图库：</strong> 仅用于将用户选择的照片附加到记录中，或将应用中的照片保存到"照片"应用。</li>
       <li><strong>Face ID：</strong> 仅用于打开已锁定的记录或锁定应用本身，生物识别信息本身不会传递给应用或开发者，仅由iOS在设备内部处理。</li>
-      <li><strong>通知：</strong> 仅用于在证件、卡片、会员资格等即将到期时在设备内发送提醒，通知内容不会发送到设备之外。</li>
+      <li><strong>通知：</strong> 仅用于在用户设定的倒数日或证件、卡片、会员资格等即将到期时在设备内发送提醒，通知内容不会发送到设备之外。</li>
     </ul>
 
     <h2>4. 备份文件</h2>
@@ -254,9 +271,10 @@
 
     <h2>5. 第三方共享</h2>
     <p>由于不收集任何数据，因此不会向第三方提供或出售任何个人信息。</p>
+    <p><strong>购买 Pro：</strong> 一次性购买的 Pro（可选）由 Apple 通过 App Store 处理付款。应用只会从 Apple 得知你的 Apple 账户是否已解锁 Pro，不会收到付款信息，开发者也不会收到任何可识别你身份的信息。</p>
 
     <h2>6. 数据删除</h2>
-    <p>删除记录后，会先进入回收站，一段时间后从设备中永久删除。删除应用后，包括保存在钥匙串中的重要信息在内的所有数据都会一并从设备中删除。</p>
+    <p>删除记录后，会先进入回收站，一段时间后从设备中永久删除。删除应用后，记录和照片会一并从设备中删除。iOS 在删除应用时不会清除钥匙串中的项目，因此重要信息中受保护的值、我的模板的栏目名称等钥匙串项目可能留在设备上。其他应用无法读取这些值，并且在重新安装应用并首次打开时会被删除。用于打开备份文件的密钥会保留，以便重新安装后恢复备份。</p>
 
     <h2>7. 儿童隐私</h2>
     <p>本应用适用于4岁及以上用户，不会故意收集13岁以下儿童的个人信息。</p>
@@ -266,6 +284,105 @@
 
     <div class="contact">
       <strong>联系方式：</strong> wowpanel.seo@gmail.com
+    </div>
+  </div>
+
+  <div class="lang-block" data-lang="zh-Hant" lang="zh-Hant">
+    <h1>TimelineVault — 隱私權政策</h1>
+    <p class="updated">最後更新日期：2026年9月4日</p>
+
+    <div class="note">
+      <strong>摘要：</strong> TimelineVault 沒有伺服器。包括筆記、照片和重要資訊在內的所有資料僅儲存在使用者的裝置中，不會傳送給包括開發者在內的任何第三方。
+    </div>
+
+    <h2>1. 蒐集的個人資料</h2>
+    <p>TimelineVault 不蒐集任何個人資料。App 沒有註冊或登入功能，不包含任何分析工具、廣告 SDK 或使用者追蹤功能。本 App 無需連網即可使用。App 的網路請求只有兩種：每天一次向公開的 App Store 查詢是否有新版本（僅傳送 App 的 ID），以及透過 Apple 的 App Store 確認是否已購買 Pro。不會傳送使用者的任何資料。</p>
+
+    <h2>2. 資料儲存方式</h2>
+    <ul>
+      <li><strong>筆記／照片記錄：</strong> 僅儲存在使用者 iPhone 的內部儲存空間中。</li>
+      <li><strong>重要資訊（密碼、證件號碼、卡片資訊等）：</strong> 儲存在 Apple 的鑰匙圈（Keychain）中，由 Face ID 或裝置密碼保護。</li>
+      <li><strong>重要資訊中附加的照片：</strong> 在裝置內部進行加密（AES-GCM）後儲存，加密金鑰不會離開該裝置。</li>
+      <li><strong>照片中的文字：</strong> 為便於搜尋，筆記和照片記錄所附照片中的文字僅由 iOS 在裝置內辨識，辨識出的文字僅儲存在裝置中。重要資訊中附加的照片不會被讀取。</li>
+      <li><strong>小工具：</strong> 倒數日的標題和日期，以及使用者開啟「在小工具中顯示」的重要資訊的名稱和到期日，會儲存在裝置內供小工具讀取，並且無需驗證即可顯示。</li>
+      <li><strong>緊急備用紙本：</strong> 僅在驗證完成後於記憶體中產生，並直接送往 iOS 的列印畫面，App 不會將其儲存為檔案。</li>
+    </ul>
+
+    <h2>3. 裝置權限使用目的</h2>
+    <ul>
+      <li><strong>相機：</strong> 僅用於拍攝照片或掃描文件，以附加到記錄中。</li>
+      <li><strong>照片圖庫：</strong> 僅用於將使用者選擇的照片附加到記錄中，或將 App 中的照片儲存到「照片」App。</li>
+      <li><strong>Face ID：</strong> 僅用於開啟已鎖定的記錄或鎖定 App 本身，生物辨識資訊本身不會傳遞給 App 或開發者，僅由 iOS 在裝置內部處理。</li>
+      <li><strong>通知：</strong> 僅用於在使用者設定的倒數日或證件、卡片、會員資格等即將到期時在裝置內傳送提醒，通知內容不會傳送到裝置之外。</li>
+    </ul>
+
+    <h2>4. 備份檔案</h2>
+    <p>當使用者自行匯出備份時，會產生一個以使用者自訂密碼加密的備份檔案。使用者可透過 iOS 的分享表單自行選擇將該檔案儲存在何處（如 iCloud 雲碟、「檔案」App 等），開發者無法取用該檔案。</p>
+
+    <h2>5. 向第三方提供</h2>
+    <p>由於不蒐集任何資料，因此不會向第三方提供或出售任何個人資料。</p>
+    <p><strong>購買 Pro：</strong> 一次性購買的 Pro（選用）由 Apple 透過 App Store 處理付款。App 只會從 Apple 得知你的 Apple 帳號是否已解鎖 Pro，不會收到付款資訊，開發者也不會收到任何可識別你身分的資訊。</p>
+
+    <h2>6. 資料刪除</h2>
+    <p>刪除記錄後，會先移到「最近刪除」，一段時間後從裝置中永久刪除。刪除 App 後，記錄和照片會一併從裝置中刪除。iOS 在刪除 App 時不會清除鑰匙圈中的項目，因此重要資訊中受保護的值、我的範本的欄位名稱等鑰匙圈項目可能留在裝置上。其他 App 無法讀取這些值，並且在重新安裝 App 並首次開啟時會被刪除。用於開啟備份檔案的金鑰會保留，以便重新安裝後回復備份。</p>
+
+    <h2>7. 兒童隱私</h2>
+    <p>本 App 適用於 4 歲以上使用者，不會刻意蒐集 13 歲以下兒童的個人資料。</p>
+
+    <h2>8. 本政策的變更</h2>
+    <p>如果個人資料的處理方式有所變更，將透過本頁面通知。</p>
+
+    <div class="contact">
+      <strong>聯絡方式：</strong> wowpanel.seo@gmail.com
+    </div>
+  </div>
+  <div class="lang-block" data-lang="fr" lang="fr">
+    <h1>TimelineVault — Politique de confidentialité</h1>
+    <p class="updated">Dernière mise à jour : 13 octobre 2026</p>
+
+    <div class="note">
+      <strong>En bref :</strong> TimelineVault n’a pas de serveur. Toutes les données (notes, photos et infos importantes) sont conservées uniquement sur votre appareil et ne sont jamais transmises à qui que ce soit, développeur compris.
+    </div>
+
+    <h2>1. Données collectées</h2>
+    <p>TimelineVault ne collecte aucune donnée personnelle. Il n’y a ni compte ni connexion, ni outil d’analyse, ni SDK publicitaire, ni suivi. L’app fonctionne entièrement hors ligne. Ses seules requêtes réseau consistent à vérifier une fois par jour, auprès de l’App Store public, si une version plus récente existe (seul l’identifiant de l’app est envoyé) et, via l’App Store d’Apple, si Pro a été acheté ; vos données ne sont jamais envoyées.</p>
+
+    <h2>2. Stockage des données</h2>
+    <ul>
+      <li><strong>Notes et photos :</strong> conservées uniquement dans le stockage local de l’appareil.</li>
+      <li><strong>Infos importantes</strong> (mots de passe, numéros de pièces d’identité, données de cartes, etc.) : conservées dans le trousseau iOS (Keychain), protégées par Face ID ou le code de votre appareil.</li>
+      <li><strong>Photos jointes aux infos importantes :</strong> chiffrées sur l’appareil (AES-GCM) ; la clé de chiffrement ne quitte jamais votre appareil.</li>
+      <li><strong>Texte dans les photos :</strong> pour que vous puissiez le rechercher, le texte des photos de vos notes et entrées photo est reconnu entièrement sur l’appareil par iOS et conservé uniquement sur votre appareil. Les photos jointes aux infos importantes ne sont jamais lues.</li>
+      <li><strong>Widget :</strong> les titres et dates de vos jours J, ainsi que le nom et la date d’expiration des infos importantes pour lesquelles vous activez « Afficher dans le widget », sont conservés sur l’appareil, là où le widget peut les lire, et sont affichés sans authentification.</li>
+      <li><strong>Copie papier d’urgence :</strong> créée en mémoire uniquement après votre authentification et transmise directement à l’écran d’impression d’iOS ; l’app ne l’enregistre pas sous forme de fichier.</li>
+    </ul>
+
+    <h2>3. Pourquoi nous demandons des autorisations</h2>
+    <ul>
+      <li><strong>Appareil photo :</strong> uniquement pour prendre une photo ou scanner un document à joindre à une entrée.</li>
+      <li><strong>Photothèque :</strong> uniquement pour joindre une photo existante ou enregistrer une photo de l’app dans votre photothèque.</li>
+      <li><strong>Face ID :</strong> uniquement pour déverrouiller les entrées protégées ou l’app elle-même ; les données biométriques sont traitées entièrement sur l’appareil par iOS et ne parviennent jamais à l’app ni au développeur.</li>
+      <li><strong>Notifications :</strong> uniquement pour vous rappeler localement un jour J que vous avez défini, ou l’expiration prochaine d’une pièce d’identité, d’une carte bancaire ou d’une carte de membre ; le contenu des notifications ne quitte jamais votre appareil.</li>
+    </ul>
+
+    <h2>4. Fichiers de sauvegarde</h2>
+    <p>Quand vous exportez une sauvegarde, elle est chiffrée avec un mot de passe que vous choisissez. Vous décidez où l’enregistrer via la feuille de partage d’iOS (iCloud Drive, app Fichiers, etc.) ; le développeur n’a aucun accès à ce fichier.</p>
+
+    <h2>5. Partage avec des tiers</h2>
+    <p>Aucune donnée n’étant collectée, aucune n’est partagée avec des tiers ni vendue.</p>
+    <p><strong>Achat de Pro :</strong> l’achat unique et facultatif de Pro est traité par Apple via l’App Store. L’app apprend seulement d’Apple si Pro est débloqué sur votre compte Apple ; elle ne reçoit jamais vos informations de paiement, et le développeur ne reçoit aucune information permettant de vous identifier.</p>
+
+    <h2>6. Suppression des données</h2>
+    <p>Les entrées supprimées passent par « Supprimés récemment », puis sont supprimées définitivement après un certain délai. Supprimer l’app efface de votre appareil vos entrées et vos photos. iOS n’efface pas les éléments du trousseau lorsqu’une app est supprimée : les éléments du trousseau, comme les valeurs protégées des infos importantes et les noms de champs de vos modèles, peuvent donc rester sur l’appareil. Les autres apps ne peuvent pas les lire, et elles sont effacées à la première ouverture de l’app après sa réinstallation. La clé qui ouvre vos fichiers de sauvegarde est conservée, afin que vous puissiez restaurer une sauvegarde après une réinstallation.</p>
+
+    <h2>7. Protection des enfants</h2>
+    <p>Cette app est classée 4+ et ne collecte pas sciemment d’informations personnelles auprès d’enfants de moins de 15 ans.</p>
+
+    <h2>8. Modifications de cette politique</h2>
+    <p>Tout changement dans notre façon de traiter les données sera indiqué sur cette page.</p>
+
+    <div class="contact">
+      <strong>Contact :</strong> wowpanel.seo@gmail.com
     </div>
   </div>
 </main>
@@ -281,8 +398,9 @@
       if (tag.indexOf('ko') === 0) return 'ko';
       if (tag.indexOf('ja') === 0) return 'ja';
       if (tag.indexOf('zh') === 0) {
-        return /hant|-tw|-hk|-mo/.test(tag) ? 'en' : 'zh-Hans';
+        return /hant|-tw|-hk|-mo/.test(tag) ? 'zh-Hant' : 'zh-Hans';
       }
+      if (tag.indexOf('fr') === 0) return 'fr';
       if (tag.indexOf('en') === 0) return 'en';
       return null;
     }
